@@ -5,7 +5,7 @@ id = "admidio"
 name = "Admidio"
 description.en = "Management system for websites of organizations and groups"
 description.fr = "Application de gestion des membres d'une association, d'un groupe ou d'une organisation"
-version = "5.0.19~ynh1"
+version = "5.0.20~ynh1"
 
 maintainers = ["otm33GH"]
 
@@ -45,8 +45,8 @@ ram.runtime = "200M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/Admidio/admidio/archive/refs/tags/v5.0.19.tar.gz"
-    sha256 = "f0a709d798af04c1f79dc0074befdc6052ede62e07c92e133f8028b49e0fa2d1"
+    url = "https://github.com/Admidio/admidio/archive/refs/tags/v5.0.20.tar.gz"
+    sha256 = "ffc2c624e22651e5a5efc3b1dd4e98dc7e780cfefa92bf7c780747455846eb83"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
